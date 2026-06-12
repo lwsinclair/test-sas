@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hello_world",
+  "source_file": "hello-world.sas",
+  "source_blob_sha": "b4b4cc94bd547d039eee31e066ab60c6323e4954",
+  "source_commit": "f7822e4d6a0e78c767d6ddb442f0394e5d0b80ef",
+  "tier": "real_data",
+  "notes": "Verbatim hello-world DATA _null_ step; concatenates two string literals and puts them to the log. No edits or mock data needed."
+}
